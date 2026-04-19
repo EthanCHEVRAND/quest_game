@@ -1,0 +1,33 @@
+# Dossiers générés par Unity (à ne PAS versionner)
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+MemoryCaptures/
+UserSettings/
+
+# Fichiers Visual Studio / Rider
+.vs/
+.vscode/
+*.csproj
+*.sln
+*.suo
+*.user
+*.pidb
+*.booproj
+
+# Fichiers OS
+.DS_Store
+Thumbs.db
+
+# Fichiers Unity spécifiques
+*.pidb.meta
+*.pdb
+*.mdb
+sysinfo.txt
+crashlytics-build.properties
+
+# JetBrains Rider
+.idea/
